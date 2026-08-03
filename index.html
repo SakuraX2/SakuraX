@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SakuraX</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Noto Sans JP",sans-serif;
+}
+
+
+body{
+
+height:100vh;
+overflow:hidden;
+
+background:
+linear-gradient(
+rgba(20,0,35,.55),
+rgba(10,0,20,.9)
+),
+url("background.jpg");
+
+background-size:cover;
+background-position:center;
+
+color:white;
+
+}
+
+
+/* 樱花动画 */
+
+.sakura{
+
+position:absolute;
+top:-30px;
+
+font-size:28px;
+
+color:#ffb7dc;
+
+animation:fall linear infinite;
+
+}
+
+
+@keyframes fall{
+
+0%{
+transform:translateY(-10vh) rotate(0deg);
+}
+
+100%{
+transform:translateY(110vh) rotate(360deg);
+}
+
+}
+
+
+
+/* 页面主体 */
+
+.container{
+
+height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+
+
+/* 顶部Logo */
+
+.logo{
+
+font-size:52px;
+
+font-weight:900;
+
+letter-spacing:4px;
+
+color:#ff9bd5;
+
+text-shadow:
+
+0 0 15px #ff4fa8,
+
+0 0 35px #ff4fa8;
+
+}
+
+
+.sub{
+
+margin-top:15px;
+
+font-size:18px;
+
+}
+
+
+
+/* SakuraX品牌 */
+
+.brand-logo{
+
+margin:35px 0;
+
+}
+
+
+
+.sakura-icon{
+
+font-size:85px;
+
+filter:
+drop-shadow(0 0 25px #ff65b8);
+
+animation:float 3s infinite;
+
+}
+
+
+@keyframes float{
+
+50%{
+transform:translateY(-12px);
+}
+
+}
+
+
+
+.brand-name{
+
+font-size:70px;
+
+font-weight:900;
+
+letter-spacing:6px;
+
+color:#ffb1dd;
+
+
+text-shadow:
+
+0 0 15px #ff3fa5,
+
+0 0 45px #ff3fa5;
+
+}
+
+
+
+.tagline{
+
+margin-top:15px;
+
+font-size:18px;
+
+color:#fff;
+
+}
+
+
+
+/* 下载按钮 */
+
+.download{
+
+display:block;
+
+width:85%;
+
+max-width:360px;
+
+padding:18px;
+
+border-radius:50px;
+
+
+background:
+
+linear-gradient(
+90deg,
+#ff3f9e,
+#ff8bd0
+);
+
+
+color:white;
+
+text-decoration:none;
+
+font-size:21px;
+
+font-weight:bold;
+
+
+box-shadow:
+
+0 0 30px #ff4fa8;
+
+
+animation:pulse 1.8s infinite;
+
+}
+
+
+
+@keyframes pulse{
+
+50%{
+
+transform:scale(1.06);
+
+}
+
+}
+
+
+
+/* 提示 */
+
+.badge{
+
+margin-top:20px;
+
+padding:8px 20px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.15);
+
+font-size:14px;
+
+}
+
+
+.info{
+
+margin-top:18px;
+
+font-size:13px;
+
+color:#ddd;
+
+line-height:1.7;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- 动态樱花 -->
+
+<div class="sakura" style="left:10%;animation-duration:8s;">🌸</div>
+
+<div class="sakura" style="left:30%;animation-duration:11s;">🌸</div>
+
+<div class="sakura" style="left:55%;animation-duration:9s;">🌸</div>
+
+<div class="sakura" style="left:80%;animation-duration:12s;">🌸</div>
+
+
+
+<div class="container">
+
+
+
+<div class="logo">
+
+🌸 SakuraX
+
+</div>
+
+
+
+<div class="sub">
+
+素敵な出会いが、ここから始まる。
+
+</div>
+
+
+
+
+<div class="brand-logo">
+
+
+<div class="sakura-icon">
+
+🌸
+
+</div>
+
+
+<div class="brand-name">
+
+SakuraX
+
+</div>
+
+
+<div class="tagline">
+
+新しい出会いを楽しもう
+
+</div>
+
+
+</div>
+
+
+
+
+<a class="download"
+
+href="https://27xbwglsst1r.zh-zone-igame.com/ZYfbo6nSHCGr--8-2">
+
+今すぐダウンロード
+
+</a>
+
+
+
+<div class="badge">
+
+Android対応 ｜ 無料インストール
+
+</div>
+
+
+
+<div class="info">
+
+18歳以上対象<br>
+
+安心して楽しめるコミュニケーションアプリ
+
+</div>
+
+
+
+</div>
+
+
+
+</body>
+
+</html>
